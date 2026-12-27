@@ -28,8 +28,8 @@ def _ensure_file():
                     "Warm regards,  \n\n"
                     "Mayank Tiwari  \n"
                     "Contact: 9319557584  \n"
-                    "Github: https://www.github.com/dev-mayanktiwari  \n"
-                    "Resume: https://drive.google.com/file/d/1tFdzcqGoUzwy5LkBUTPdg6v4f71dOcDs/view"
+                    "Github: https://www.github.com/jisukumarmishra  \n"
+                    "Resume: https://drive.google.com/file/d/1i4qTP61dY17nwWYxIJCVeMZgbZxynKhM/view" 
                 ),
                 "variables": ["name", "company"],
                 "created_at": datetime.now().isoformat(),
